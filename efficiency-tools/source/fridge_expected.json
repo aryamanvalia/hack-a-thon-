@@ -1,0 +1,700 @@
+[
+ {
+  "days": 2,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "rice",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "tomato",
+    "quantity": "2"
+   },
+   {
+    "confidence": "high",
+    "name": "onion",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "curd",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "egg",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "spinach",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "paneer",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Tomato rice",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 4.0,
+     "uses": [
+      "rice",
+      "tomato",
+      "onion"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Palak paneer",
+     "food_type": "curry",
+     "meal": "dinner",
+     "portion_scale": 4.0,
+     "uses": [
+      "spinach",
+      "paneer"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Curd rice",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 4.0,
+     "uses": [
+      "rice",
+      "curd"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Tomato soup",
+     "food_type": "soup",
+     "meal": "dinner",
+     "portion_scale": 4.0,
+     "uses": [
+      "tomato",
+      "onion"
+     ]
+    }
+   ],
+   "unused": [
+    "egg"
+   ]
+  },
+  "profile": {
+   "appetite": "average",
+   "diet": "vegetarian",
+   "household_size": 4,
+   "meals_per_day": 3
+  },
+  "text": "rice, 2 tomatoes, onion, curd, egg, spinach, paneer"
+ },
+ {
+  "days": 3,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "onion",
+    "quantity": "2"
+   },
+   {
+    "confidence": "high",
+    "name": "rice",
+    "quantity": "500g"
+   },
+   {
+    "confidence": "high",
+    "name": "egg",
+    "quantity": "a dozen"
+   },
+   {
+    "confidence": "high",
+    "name": "tomato",
+    "quantity": "3"
+   },
+   {
+    "confidence": "high",
+    "name": "curd",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "chicken",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Chicken biryani",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "rice",
+      "curd",
+      "chicken"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Egg curry",
+     "food_type": "curry",
+     "meal": "dinner",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "egg",
+      "tomato"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Tomato rice",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "rice",
+      "tomato"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Chicken curry",
+     "food_type": "curry",
+     "meal": "dinner",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "tomato",
+      "chicken"
+     ]
+    },
+    {
+     "day": 3,
+     "dish": "Egg fried rice",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "rice",
+      "egg"
+     ]
+    },
+    {
+     "day": 3,
+     "dish": "Masala omelette",
+     "food_type": "egg",
+     "meal": "dinner",
+     "portion_scale": 2.4,
+     "uses": [
+      "onion",
+      "egg",
+      "tomato"
+     ]
+    }
+   ],
+   "unused": []
+  },
+  "profile": {
+   "appetite": "large",
+   "diet": "non-vegetarian",
+   "household_size": 2,
+   "meals_per_day": 2
+  },
+  "text": "2 onions, 500g rice, a dozen eggs, tomato x3, curd, chicken"
+ },
+ {
+  "days": 2,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "potato",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "cauliflower",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "flour",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "milk",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "bread",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "cheese",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "cucumber",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Aloo gobi",
+     "food_type": "curry",
+     "meal": "lunch",
+     "portion_scale": 0.8,
+     "uses": [
+      "potato",
+      "cauliflower"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Aloo paratha",
+     "food_type": "bread",
+     "meal": "dinner",
+     "portion_scale": 0.8,
+     "uses": [
+      "potato",
+      "flour"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Gobi paratha",
+     "food_type": "bread",
+     "meal": "lunch",
+     "portion_scale": 0.8,
+     "uses": [
+      "cauliflower",
+      "flour"
+     ]
+    }
+   ],
+   "unused": [
+    "milk",
+    "bread",
+    "cheese",
+    "cucumber"
+   ]
+  },
+  "profile": {
+   "appetite": "small",
+   "diet": "vegan",
+   "household_size": 1,
+   "meals_per_day": 3
+  },
+  "text": "potato, cauliflower, flour, milk, bread, cheese, cucumber"
+ },
+ {
+  "days": 3,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "lentil",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "onion",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "tomato",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "spinach",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "rice",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "carrot",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "pea",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Vegetable pulao",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 3.0,
+     "uses": [
+      "onion",
+      "rice",
+      "carrot",
+      "pea"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Dal tadka",
+     "food_type": "dal",
+     "meal": "dinner",
+     "portion_scale": 3.0,
+     "uses": [
+      "lentil",
+      "onion",
+      "tomato"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Dal palak",
+     "food_type": "dal",
+     "meal": "lunch",
+     "portion_scale": 3.0,
+     "uses": [
+      "lentil",
+      "spinach"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Tomato rice",
+     "food_type": "rice",
+     "meal": "dinner",
+     "portion_scale": 3.0,
+     "uses": [
+      "onion",
+      "tomato",
+      "rice"
+     ]
+    },
+    {
+     "day": 3,
+     "dish": "Lentil soup",
+     "food_type": "soup",
+     "meal": "lunch",
+     "portion_scale": 3.0,
+     "uses": [
+      "lentil",
+      "onion",
+      "carrot"
+     ]
+    },
+    {
+     "day": 3,
+     "dish": "Tomato soup",
+     "food_type": "soup",
+     "meal": "dinner",
+     "portion_scale": 3.0,
+     "uses": [
+      "onion",
+      "tomato"
+     ]
+    }
+   ],
+   "unused": []
+  },
+  "profile": {
+   "diet": "custom:egg,dairy",
+   "household_size": 3,
+   "meals_per_day": 3
+  },
+  "text": "lentil, onion, tomato, spinach, rice, carrot, pea"
+ },
+ {
+  "days": 2,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "maggi",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "anda",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "pyaz",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "tamatar",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "doodh",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "atta",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "aloo",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Masala omelette",
+     "food_type": "egg",
+     "meal": "breakfast",
+     "portion_scale": 2.0,
+     "uses": [
+      "anda",
+      "pyaz",
+      "tamatar"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Aloo paratha",
+     "food_type": "bread",
+     "meal": "lunch",
+     "portion_scale": 2.0,
+     "uses": [
+      "atta",
+      "aloo"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Egg curry",
+     "food_type": "curry",
+     "meal": "dinner",
+     "portion_scale": 2.0,
+     "uses": [
+      "anda",
+      "pyaz",
+      "tamatar"
+     ]
+    },
+    {
+     "day": 2,
+     "dish": "Tomato soup",
+     "food_type": "soup",
+     "meal": "lunch",
+     "portion_scale": 2.0,
+     "uses": [
+      "pyaz",
+      "tamatar"
+     ]
+    }
+   ],
+   "unused": [
+    "maggi",
+    "doodh"
+   ]
+  },
+  "profile": {
+   "appetite": "average",
+   "avoid": "noodle",
+   "household_size": 2,
+   "meals_per_day": 3
+  },
+  "text": "maggi, anda, pyaz, tamatar, doodh, atta, aloo"
+ },
+ {
+  "days": 2,
+  "ingredients": [],
+  "plan": {
+   "meals": [],
+   "unused": []
+  },
+  "profile": {
+   "household_size": 2
+  },
+  "text": ""
+ },
+ {
+  "days": 1,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "rice",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [],
+   "unused": [
+    "rice"
+   ]
+  },
+  "profile": {
+   "household_size": 2,
+   "meals_per_day": 1
+  },
+  "text": "rice"
+ },
+ {
+  "days": 3,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "potato",
+    "quantity": "2 kg"
+   },
+   {
+    "confidence": "high",
+    "name": "cabbage",
+    "quantity": "half"
+   },
+   {
+    "confidence": "high",
+    "name": "milk",
+    "quantity": "1 litre"
+   },
+   {
+    "confidence": "high",
+    "name": "bread",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "egg",
+    "quantity": "3"
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Scrambled eggs on toast",
+     "food_type": "egg",
+     "meal": "breakfast",
+     "portion_scale": 6.0,
+     "uses": [
+      "bread",
+      "egg"
+     ]
+    }
+   ],
+   "unused": [
+    "potato",
+    "cabbage",
+    "milk"
+   ]
+  },
+  "profile": {
+   "appetite": "large",
+   "household_size": 5,
+   "meals_per_day": 3
+  },
+  "text": "- 2 kg potatoes\n- half cabbage\n* milk - 1 litre\n1. bread\n2) 3 eggs"
+ },
+ {
+  "days": 2,
+  "ingredients": [
+   {
+    "confidence": "high",
+    "name": "chicken",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "rice",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "onion",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "curd",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "yoghurt",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "brinjal",
+    "quantity": null
+   },
+   {
+    "confidence": "high",
+    "name": "bhindi",
+    "quantity": null
+   }
+  ],
+  "plan": {
+   "meals": [
+    {
+     "day": 1,
+     "dish": "Curd rice",
+     "food_type": "rice",
+     "meal": "lunch",
+     "portion_scale": 2.0,
+     "uses": [
+      "rice",
+      "curd",
+      "yoghurt"
+     ]
+    },
+    {
+     "day": 1,
+     "dish": "Bhindi masala",
+     "food_type": "curry",
+     "meal": "dinner",
+     "portion_scale": 2.0,
+     "uses": [
+      "onion",
+      "bhindi"
+     ]
+    }
+   ],
+   "unused": [
+    "chicken",
+    "brinjal"
+   ]
+  },
+  "profile": {
+   "diet": "pescatarian",
+   "household_size": 2,
+   "meals_per_day": 3
+  },
+  "text": "chicken, rice, onion, curd, yoghurt, brinjal, bhindi"
+ }
+]
